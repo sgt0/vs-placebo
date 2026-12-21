@@ -1,4 +1,4 @@
-FROM debian:unstable-slim@sha256:4629867cb5aa1f25958b91d0ac0a867308ec5a72d470811fc2e551df1e240087 AS builder
+FROM debian:unstable-slim@sha256:bfa72ea23abe7a4b3cff4b8bd23e73eada99b22113b39d39b3b10f68620eccb5 AS builder
 
 ARG GLSLANG_BRANCH=vulkan-sdk-1.4.328.1
 ARG SHADERC_BRANCH=v2025.4
